@@ -395,4 +395,54 @@ De plus nous avons réalisé une vidéo promotionnelle de 3 à 5 min sur la qual
             link: "projet.html?id=yubaba"
         }
     },
+
+    // PROJET 10 : reseau le saint
+
+    "reseau le saint": {
+        meta: {
+            date: "DATE : 2026-2028",
+            title: "Chargée de communication en alternance au Réseau Le Saint",
+            subtitle: "RÉSUMÉ",
+            intro_text: "Différents contenus multimédia que j'ai pu réaliser durant mon alternance d'un an en tant qu'assistante chargée de communication. Mon rôle était la gestion et la création d'articles pour le site web ainsi que la création de contenus multimédia tels que des affiches, des couvertures et pages de magazines et divers documents et enfin la gestion des réseaux sociaux."
+        },
+
+        gallery: [
+            {
+                title: "Page dans le magazine 'Bretagne Mag'",
+                subtitle: "J'ai réalisé la mise en page d'une pleine page d'un magazine centré sur Trébeurden. J'ai choisi une photo représentative du lieu et j'ai ajouté le logo de l'office, la carte de la Bretagne pour situer et un texte avec un appel à action en direction des lecteurs. • Illustrator",
+                image: "media/Office/bretagnemag.jpg"
+            },
+            {
+                title: "Page dans le magazine 'Seniors Mag'",
+                subtitle: "J'ai rédigé le texte et mis en forme le tout en respectant des contraintes imposées (taille de la police, nombre de colonnes et d'images). Pour cette édition, le texte aborde le patrimoine culturel et gastronomique de la région en plusieurs paragraphes et se termine par un appel à l'action encadré en rose. On y retrouve plusieurs éléments de la charte graphique : la couleur et le motif de la vague au niveau des photos. • InDesign",
+                image: "media/Office/seniormag.jpg"
+            },
+            {
+                title: "Page de publicité de la Côte de Granit Rose",
+                subtitle: "Pour une nouvelle édition, j'ai reproduit une page existante de A à Z pour y modifier la photo. • Affinity",
+                image: "media/Office/pubcdgr.jpg"
+            },
+            {
+                title: "Pages de couverture pour des guides touristiques",
+                subtitle: "J'ai élaboré ces pages de couvertures de A à Z en prenant l'inspiration d'une couverture réalisée par un prestataire, le tout pour conserver une cohérence visuelle entre les guides. J'ai respecté les polices et j'ai créé les ficelles pour chaque couverture. • Illustrator",
+                images: ["media/Office/gites.jpg", "media/Office/hotels.jpg", "media/Office/locatifs.jpg", "media/Office/pleinair.jpg"]
+            },
+            {
+                title: "Pages de couvertures pour des guides touristiques",
+                subtitle: "En conservant la même cohérence visuelle, j'ai également produit ces couvertures pour des guides de lieux accessibles à tous. • InDesign",
+                images: ["media/Office/couvlieux.jpg", "media/Office/couvlieux2.jpg"]
+            },
+            {
+                title: "Affiche Promotionnelle",
+                subtitle: "J'ai produit une affiche à destination des saisonniers des différents offices. J'ai utilisé le tutoiement car c'est une cible jeune et ils sont représentés autour d'une table sur la photo utilisée. On y retrouve des éléments de la charte graphique : le rose et les vagues au niveau de la photo. Pour l'appel à l'action, j'ai laissé un espace pour un QR Code, permettant aux saisonniers de facilement scanner avec leur téléphone. • Affinity",
+                image: "media/Office/flyer.jpg"
+            },
+
+        ],
+
+        next_project: {
+            name: "Yubaba Bathhouse App",
+            link: "projet.html?id=yubaba"
+        }
+    },
 }

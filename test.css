@@ -1,10 +1,10 @@
 /* --- Variables & Reset --- */
 :root {
     --bg-cream: #ffffff;
-    --orange: #FF5E1A;
+    --orange: #eb5e3d;
     --yellow: #FFC107;
     --black: #1A1A1A;
-    --blue: #4F6DFF;
+    --blue: #d8effd;
     --c1: #b8d8f0; /* bleu clair */
     --c2: #f7b8c8;
     --font-display: "Neulis Alt", sans-serif;
@@ -94,7 +94,6 @@ li {
     align-items: center;
 }
 
-/* Le Titre Central (Statique) */
 .hero-static-content {
     position: relative;
     z-index: 1;
@@ -107,7 +106,7 @@ li {
     font-family: var(--font-display);
     font-size: 8rem;
     color: var(--orange);
-    line-height: 0.9;
+    line-height: 1;
     text-shadow: 4px 4px 0px rgba(34, 13, 2, 0.944);
     /* Changé en noir pour le contraste sur fond crème */
     margin: 10px 0;
@@ -120,7 +119,6 @@ li {
     font-size: 1.5rem;
 }
 
-/* --- LOGIQUE DRAGGABLE GÉNÉRALE --- */
 .draggable-item {
     position: absolute;
     cursor: grab;
